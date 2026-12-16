@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
+import { LogoutButton } from "@/components/logout-button";
 import { Brand } from "./brand";
 import { isActive, navItems } from "./navigation";
 
@@ -39,6 +40,9 @@ export function Sidebar() {
           })}
         </ul>
       </nav>
+      <div className="border-t border-border p-3">
+        <LogoutButton />
+      </div>
     </aside>
   );
 }
