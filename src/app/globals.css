@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/*
+ * Ontwerpbasis van Elfy.
+ * Kleuren en typografie staan hier op één plek, zodat alle componenten
+ * dezelfde taal spreken. Gebruik deze tokens (bg-primary, text-muted, ...)
+ * in plaats van losse hex-waarden.
+ */
+@theme {
+  --color-background: #f5f6f8;
+  --color-surface: #ffffff;
+  --color-foreground: #0f172a;
+  --color-muted: #64748b;
+  --color-muted-surface: #f1f5f9;
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  --color-primary: #1d4ed8;
+  --color-primary-hover: #1e40af;
+  --color-primary-foreground: #ffffff;
+  --color-primary-soft: #eff4ff;
+
+  --color-ring: #3b82f6;
+  --color-danger: #b91c1c;
+
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+
+  --radius-card: 0.875rem;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
+
+/* Eén consistente focusstijl voor toetsenbordgebruik. */
+:focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 2px;
+}
