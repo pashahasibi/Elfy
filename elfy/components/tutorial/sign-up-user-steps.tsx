@@ -73,17 +73,16 @@ export function SignUpUserSteps() {
           </Link>
         </TutorialStep>
       ) : null}
-      <TutorialStep title="Sign up your first user">
+      <TutorialStep title="Sign in with an invited user">
         <p>
-          Head over to the{" "}
+          Create a user in your Supabase dashboard and head over to{" "}
           <Link
-            href="auth/sign-up"
+            href="/auth/login"
             className="font-bold hover:underline text-foreground/80"
           >
-            Sign up
+            Login
           </Link>{" "}
-          page and sign up your first user. It&apos;s okay if this is just you
-          for now. Your awesome idea will have plenty of users later!
+          to sign in.
         </p>
       </TutorialStep>
     </ol>
